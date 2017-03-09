@@ -41,7 +41,7 @@ config folders can be found at ```kinova-ros/kinova_moveit/robot_configs/```
 ### Move groups
 The robots have been setup to use two move groups - 1) arm 2) gripper
 
-![alt text](jaco_move_groups.png)
+[[images/jaco_move_groups.png]]
 
 # Interacting with Robot using MoveIt RViz plugin
 
@@ -101,7 +101,7 @@ The image below shows the RViz window with the MoveIt! plugin. You can move the 
 using the interactive markers (marked in the image by a red rectangle). While you move the end-effector
 MoveIt! runs inverse kinematics to update the joint positions while you drag the marker.
 
-![alt text](jaco_rviz_moveIt.png)
+[[images/(jaco_rviz_moveIt.png]]
 
 ### Setting Start and Goal poses
 
