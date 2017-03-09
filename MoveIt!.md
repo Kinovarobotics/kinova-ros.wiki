@@ -101,7 +101,7 @@ The image below shows the RViz window with the MoveIt! plugin. You can move the 
 using the interactive markers (marked in the image by a red rectangle). While you move the end-effector
 MoveIt! runs inverse kinematics to update the joint positions while you drag the marker.
 
-[[images/(jaco_rviz_moveIt.png]]
+[[images/jaco_rviz_moveIt.png]]
 
 ### Setting Start and Goal poses
 
