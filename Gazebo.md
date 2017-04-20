@@ -82,7 +82,7 @@ rosrun kinova_control move_robot.py j2n6s300
 The robot can also be commanded joint by joint through rqt - 
 
 ```
-roslaunch kinova_control kinova_rqt.launch j2n6s300 
+roslaunch kinova_control kinova_rqt.launch kinova_robotType:=j2n6s300 
 ```
 
 For this however, set use_trajectory_controller = false as explained above.
