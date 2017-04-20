@@ -68,7 +68,7 @@ By default the controller is set to launch a trajectory position controller, thi
 If you would like to control the joint by joint, set use_trajectory_controller = false
 
 ```
-roslaunch kinova_gazebo robot_launch.launch kinova_robotType:=j2n6s300 use_trajectory_controller:= false
+roslaunch kinova_gazebo robot_launch.launch kinova_robotType:=j2n6s300 use_trajectory_controller:=false
 ```
 
 ### Moving the robot
