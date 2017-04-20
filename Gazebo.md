@@ -56,7 +56,7 @@ Recommended way to control the robot is to use trajectory controller.
 You can launch Gazebo using the launch file -
  
 ```
-roslaunch kinova_gazebo robot_launch.launch kinova_robotName:=j2n6s300
+roslaunch kinova_gazebo robot_launch.launch kinova_robotType:=j2n6s300
 ```
 
 The launch file -
@@ -68,7 +68,7 @@ By default the controller is set to launch a trajectory position controller, thi
 If you would like to control the joint by joint, set use_trajectory_controller = false
 
 ```
-roslaunch kinova_gazebo robot_launch.launch kinova_robotName:=j2n6s300 use_trajectory_controller:= false
+roslaunch kinova_gazebo robot_launch.launch kinova_robotType:=j2n6s300 use_trajectory_controller:= false
 ```
 
 ### Moving the robot
