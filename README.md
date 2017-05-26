@@ -21,7 +21,7 @@ specific to 7 dof robot:
 
 for all robots:
 
--fix in home_arm service (before, was not working when robot was connected through Ethernet)
+- fix in home_arm service (before, was not working when robot was connected through Ethernet)
 - commented out the COM parameters all set to zero in kinova_bringup/launch/config/robot_parameters.yaml, or else the robot does not compensate gravity accurately when switched to admittance or torque mode. These COM parameters can be commented out if the user wants to change the default COM parameters, but by default, we take for granted that the user wants to use the parameters already implemented in the robot.
 - change the order conditions are checked in the kinova_joint_angles_action.cpp, kinova_tool_pose_action.cpp and kinova_fingers_action.cpp to insure that the robot does not accept new goals after having been stopped (emergency stop). See issue #92 for more details.
 
