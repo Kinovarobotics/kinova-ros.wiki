@@ -177,7 +177,7 @@ The recommended kinematics plugin to use is **Trac_IK** with parameter solve typ
 the parameter '/pick_place/solve_type' in the parameter server.
 
 **IKFast** works well too, unfortunately, it often gives the elbow down solution which is
-undesireble. This will be improved with future releases.
+undesirable. This will be improved with future releases.
 
 **KDL** has a higher faliure rate than the other two.  
 
