@@ -21,8 +21,9 @@ sudo apt-get install ros-indigo-gazebo-ros*
 ```
 2. Install ros_control [ros_controllers repository](https://github.com/ros-controls/ros_controllers "https://github.com/ros-controls/ros_controllers").  
 ```
-sudo apt-get install ros-indigo-gazebo-ros-control
-sudo apt-get install ros-indigo-ros-controllers*
+sudo apt-get install ros-<distro>-gazebo-ros-control
+sudo apt-get install ros-<distro>-ros-controllers*
+sudo apt-get install ros-<distro>-trac-ik-kinematics-plugin
 ```
 
 3. Checkout kinova-ros in your catkin workspace  
@@ -63,6 +64,11 @@ The launch file -
 1) Launches Gazebo
 2) Loads the robot model in Gazebo
 3) Launches ros_control controller for the robot
+4) Loads RViz with an empty default view
+
+To show the robot's state in RViz -
+1) in Displays, change `Global Options > Fixed Frame` to `world`
+2) in Displays, click `Add`, and select `rviz > RobotModel`
 
 By default the controller is set to launch a trajectory position controller, this is how moveIt! commands the robot.
 If you would like to control the joint by joint, set use_trajectory_controller = false
