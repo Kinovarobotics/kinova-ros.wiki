@@ -59,7 +59,7 @@ The package may work with other configurations as well, but it has only been tes
 
 ## MoveIt!
 #### new in release 1.2.0
-The readme for MoveIt! support is available [here](/kinova_moveit)
+The readme for MoveIt! support is available [here](https://github.com/Kinovarobotics/kinova-ros/blob/master/kinova_moveit/MoveIt.md)
 
 ## file system
  - kinova_bringup: launch file to start kinova_driver and apply some configurations
